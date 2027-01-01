@@ -150,3 +150,29 @@
     }
   }
 }
+
+/* ========================================
+   サイト背景画像
+======================================== */
+
+/* ライトモード */
+html {
+    background-image:
+        linear-gradient(
+            rgba(255, 255, 255, 0.55),
+            rgba(255, 255, 255, 0.55)
+        ),
+        url("/marron-notes/images/bg_top_w.png");
+    background-repeat: repeat;
+    background-position: top left;
+}
+
+/* ダークモード */
+html.dark {
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.55),
+            rgba(0, 0, 0, 0.55)
+        ),
+        url("/marron-notes/images/bg_top_b.png");
+}
